@@ -1,0 +1,9 @@
+{
+  "name": "jirai-glico-server",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
+  // 公開後は自分の GitHub Pages の「https://<ユーザー名>.github.io」に書き換える（末尾の / やパスは付けない）
+  "vars": { "https://funa-kai.github.io": "*" }
+}
